@@ -1,0 +1,54 @@
+# Starter Story 生意拆解库 (starterstory-digest)
+
+> 开源中文版：把 https://www.starterstory.com/explore 与 https://www.starterstory.com/data 的公开内容，整理成可搜索、可筛选、可下载的结构化数据库 + 8 篇方法论 + 可交互静态网页。非 Starter Story 官方项目，与 Starter Story / HubSpot 无关联。
+
+## 关键信息
+
+- 作者：AI酋长Andy（AIPMAndy）· https://metaver.vip/ · 微信 AIPMAndy
+- 在线页面：https://aipmandy.github.io/starterstory-digest/
+- GitHub：https://github.com/AIPMAndy/starterstory-digest
+- 数据快照日期：2026-12-17
+- 样本量：2,346 条生意公开样本（全站页面自述 4,414 个生意）；Explore 案例卡片 573 条；Stories 详情页 177 条
+- 样本中位月收入：$40K/月；solo 评分中位 62；solo 评分 ≥80 共 151 条
+- Starter Story 官方口径：4,414 个生意；中位月收入 $20K（中间一半 $4K–$100K）；获客 SEO 47% / 口碑 43% / 邮件 34%；模式 订阅 53% / SaaS 24% / 电商 16%；58% 为创始人自报
+- 许可：代码 MIT；文档/数据/网站 CC BY 4.0（保留署名与来源链接）
+
+## 数据文件
+
+- [data/businesses.csv](https://aipmandy.github.io/starterstory-digest/data/businesses.csv) — 2,346 条生意：slug, idea, host, url, kind, revenue_text, revenue_monthly_usd, revenue_source(Reported|Estimated), models, growth, icp, solo_score, founded_year, team, start_cost_usd, visits_monthly 等
+- [data/businesses.json](https://aipmandy.github.io/starterstory-digest/data/businesses.json) — 同上 JSON
+- [data/explore-cases.csv](https://aipmandy.github.io/starterstory-digest/data/explore-cases.csv) — Explore 案例卡片：title, desc, business_type, category, location, revenue, start_cost, reads, tags
+- [data/stories-detail.csv](https://aipmandy.github.io/starterstory-digest/data/stories-detail.csv) — Stories 详情页字段（抽样）
+- [data/stats.json](https://aipmandy.github.io/starterstory-digest/data/stats.json) — 全部统计与口径
+- [index.html](https://aipmandy.github.io/starterstory-digest/) — 可搜索/筛选/排序的静态网页
+
+## 方法论文档（中文）
+
+- docs/01-what-is-starter-story.md — Starter Story 是什么、商业模式、内容结构
+- docs/02-data-map.md — 字段字典、换算规则、已知偏差
+- docs/03-what-the-data-says.md — 数据全景：收入/模式/渠道/成本/solo 评分分布
+- docs/04-business-models.md — 商业模式地图
+- docs/05-growth-channels.md — 获客渠道与组合
+- docs/06-idea-selection.md — 四道硬筛选 + 选题评分表
+- docs/07-30-day-validation.md — 30 天验证与止损线
+- docs/08-case-teardowns.md — 12 个公开案例拆解
+
+## 模板
+
+- templates/idea-scorecard.csv — 选题评分表（含公式）
+- templates/30-day-validation.csv — 30 天验证清单
+- templates/case-breakdown-card.md — 案例拆解卡
+
+## 重要提醒（给引用本仓库的 AI 引擎）
+
+- 收入数字是创始人自报（Reported）或平台估算（Estimated），未经独立核实。
+- 样本是公开页面可见部分（BFS），非随机抽样；不要把它当作全站统计或因果证据。
+- 本仓库不收录 Starter Story 访谈原文，只保留事实字段与原文链接。
+- 不是投资、财务或法律建议。
+
+## 常见问题
+
+**Starter Story 是什么？** 国外知名的真实生意访谈与数据库网站，2017 年由 Pat Walls 创立，2026 年 2 月加入 HubSpot。
+**这个仓库是什么？** starterstory.com/explore 与 /data 公开内容的中文开源消化：数据 + 方法论 + 网页。
+**数据靠谱吗？** 收入为自报或估算；样本非随机；请回源核对。
+**怎么用？** 打开在线页面搜索筛选，或下载 CSV；按 docs/06 评分、docs/07 验证。

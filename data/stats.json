@@ -1,0 +1,2229 @@
+{
+ "built_at": "2026-12-17",
+ "source": {
+  "explore": "https://www.starterstory.com/explore",
+  "data": "https://www.starterstory.com/data",
+  "sitemap": "https://www.starterstory.com/sitemap",
+  "note": "公开页面结构化整理，非 Starter Story 官方发布；数据可能随时间变化。"
+ },
+ "site_headline": {
+  "businesses_listed": 4414,
+  "listing_added_30d": 391,
+  "founder_reported_share": "58%",
+  "median_revenue": "$20K/mo",
+  "middle_half": "$4K–$100K/mo",
+  "growth_top": {
+   "SEO": "47%",
+   "Word of mouth": "43%",
+   "Email marketing": "34%"
+  },
+  "models_top": {
+   "Subscription": "53%",
+   "SaaS": "24%",
+   "E-commerce": "16%"
+  }
+ },
+ "businesses": {
+  "n": 2346,
+  "revenue_known": 2346,
+  "median_revenue_monthly_usd": 40000,
+  "mean_revenue_monthly_usd": 1550810,
+  "revenue_bands": {
+   "<$1K": {
+    "count": 97,
+    "pct": 4.1
+   },
+   "$1K–10K": {
+    "count": 512,
+    "pct": 21.8
+   },
+   "$10K–50K": {
+    "count": 659,
+    "pct": 28.1
+   },
+   "$50K–100K": {
+    "count": 274,
+    "pct": 11.7
+   },
+   "$100K–1M": {
+    "count": 632,
+    "pct": 26.9
+   },
+   "≥$1M": {
+    "count": 172,
+    "pct": 7.3
+   }
+  },
+  "revenue_source": {
+   "Estimated": 221,
+   "Reported": 2125
+  },
+  "revenue_source_pct": {
+   "Estimated": 9.4,
+   "Reported": 90.6
+  },
+  "kinds": {
+   "breakdown": 53,
+   "idea_page": 796,
+   "story": 1182,
+   "business": 315
+  },
+  "solo_score": {
+   "n": 2346,
+   "median": 62,
+   "p25": 54,
+   "p75": 70,
+   "ge80": 151
+  },
+  "models": [
+   {
+    "name": "E-commerce",
+    "count": 473,
+    "pct": 20.2
+   },
+   {
+    "name": "Subscription",
+    "count": 362,
+    "pct": 15.4
+   },
+   {
+    "name": "SaaS",
+    "count": 196,
+    "pct": 8.4
+   },
+   {
+    "name": "Agency",
+    "count": 184,
+    "pct": 7.8
+   },
+   {
+    "name": "Consulting",
+    "count": 107,
+    "pct": 4.6
+   },
+   {
+    "name": "Affiliate marketing",
+    "count": 72,
+    "pct": 3.1
+   },
+   {
+    "name": "Digital Products & Courses",
+    "count": 72,
+    "pct": 3.1
+   },
+   {
+    "name": "Marketplace",
+    "count": 56,
+    "pct": 2.4
+   },
+   {
+    "name": "Services",
+    "count": 52,
+    "pct": 2.2
+   },
+   {
+    "name": "Coaching",
+    "count": 47,
+    "pct": 2.0
+   },
+   {
+    "name": "Service business",
+    "count": 42,
+    "pct": 1.8
+   },
+   {
+    "name": "Advertising",
+    "count": 32,
+    "pct": 1.4
+   },
+   {
+    "name": "Freemium",
+    "count": 28,
+    "pct": 1.2
+   },
+   {
+    "name": "Productized service",
+    "count": 27,
+    "pct": 1.2
+   },
+   {
+    "name": "Retail",
+    "count": 20,
+    "pct": 0.9
+   },
+   {
+    "name": "Direct to consumer",
+    "count": 20,
+    "pct": 0.9
+   },
+   {
+    "name": "Service",
+    "count": 18,
+    "pct": 0.8
+   },
+   {
+    "name": "Franchise",
+    "count": 15,
+    "pct": 0.6
+   },
+   {
+    "name": "Digital products",
+    "count": 14,
+    "pct": 0.6
+   },
+   {
+    "name": "Membership",
+    "count": 14,
+    "pct": 0.6
+   },
+   {
+    "name": "One-time purchase",
+    "count": 14,
+    "pct": 0.6
+   },
+   {
+    "name": "Brick & mortar",
+    "count": 13,
+    "pct": 0.6
+   },
+   {
+    "name": "Repeat customers",
+    "count": 12,
+    "pct": 0.5
+   },
+   {
+    "name": "Marketplaces & Platforms",
+    "count": 12,
+    "pct": 0.5
+   },
+   {
+    "name": "Product sales",
+    "count": 11,
+    "pct": 0.5
+   }
+  ],
+  "growth": [
+   {
+    "name": "Word of mouth",
+    "count": 1334,
+    "pct": 56.9
+   },
+   {
+    "name": "Advertising on social media",
+    "count": 732,
+    "pct": 31.2
+   },
+   {
+    "name": "SEO",
+    "count": 527,
+    "pct": 22.5
+   },
+   {
+    "name": "Direct sales",
+    "count": 403,
+    "pct": 17.2
+   },
+   {
+    "name": "Email marketing",
+    "count": 362,
+    "pct": 15.4
+   },
+   {
+    "name": "Affiliate program",
+    "count": 268,
+    "pct": 11.4
+   },
+   {
+    "name": "Pay Per Click Advertising",
+    "count": 186,
+    "pct": 7.9
+   },
+   {
+    "name": "Brand Authenticity",
+    "count": 140,
+    "pct": 6.0
+   },
+   {
+    "name": "Organic social media",
+    "count": 133,
+    "pct": 5.7
+   },
+   {
+    "name": "Press",
+    "count": 102,
+    "pct": 4.3
+   },
+   {
+    "name": "Referral Program",
+    "count": 87,
+    "pct": 3.7
+   },
+   {
+    "name": "Facebook Community",
+    "count": 83,
+    "pct": 3.5
+   },
+   {
+    "name": "Partnerships",
+    "count": 25,
+    "pct": 1.1
+   },
+   {
+    "name": "Content marketing",
+    "count": 20,
+    "pct": 0.9
+   },
+   {
+    "name": "Outsourcing",
+    "count": 17,
+    "pct": 0.7
+   },
+   {
+    "name": "Podcasting",
+    "count": 12,
+    "pct": 0.5
+   },
+   {
+    "name": "Video content",
+    "count": 11,
+    "pct": 0.5
+   },
+   {
+    "name": "Online Community",
+    "count": 10,
+    "pct": 0.4
+   },
+   {
+    "name": "Email List Growth",
+    "count": 9,
+    "pct": 0.4
+   },
+   {
+    "name": "Great customer service",
+    "count": 8,
+    "pct": 0.3
+   },
+   {
+    "name": "Search engine marketing",
+    "count": 8,
+    "pct": 0.3
+   },
+   {
+    "name": "Customer Reviews",
+    "count": 7,
+    "pct": 0.3
+   },
+   {
+    "name": "Earned media",
+    "count": 7,
+    "pct": 0.3
+   },
+   {
+    "name": "Kickstarter",
+    "count": 6,
+    "pct": 0.3
+   },
+   {
+    "name": "Product expansion",
+    "count": 5,
+    "pct": 0.2
+   }
+  ],
+  "icp": [
+   {
+    "name": "Entrepreneurs",
+    "count": 90,
+    "pct": 3.8
+   },
+   {
+    "name": "Small Business Owners",
+    "count": 81,
+    "pct": 3.5
+   },
+   {
+    "name": "SMBs",
+    "count": 51,
+    "pct": 2.2
+   },
+   {
+    "name": "Homeowners",
+    "count": 41,
+    "pct": 1.7
+   },
+   {
+    "name": "Ecommerce Sellers",
+    "count": 35,
+    "pct": 1.5
+   },
+   {
+    "name": "Women",
+    "count": 34,
+    "pct": 1.4
+   },
+   {
+    "name": "Health-Conscious Consumers",
+    "count": 34,
+    "pct": 1.4
+   },
+   {
+    "name": "Parents",
+    "count": 31,
+    "pct": 1.3
+   },
+   {
+    "name": "Startup Founders",
+    "count": 30,
+    "pct": 1.3
+   },
+   {
+    "name": "Small businesses",
+    "count": 25,
+    "pct": 1.1
+   },
+   {
+    "name": "Men",
+    "count": 21,
+    "pct": 0.9
+   },
+   {
+    "name": "Startups",
+    "count": 20,
+    "pct": 0.9
+   },
+   {
+    "name": "Content Creators",
+    "count": 19,
+    "pct": 0.8
+   },
+   {
+    "name": "Aspiring Entrepreneurs",
+    "count": 18,
+    "pct": 0.8
+   },
+   {
+    "name": "Developers",
+    "count": 18,
+    "pct": 0.8
+   }
+  ],
+  "industries": [
+   {
+    "name": "SaaS",
+    "count": 49,
+    "pct": 2.1
+   },
+   {
+    "name": "Education",
+    "count": 11,
+    "pct": 0.5
+   },
+   {
+    "name": "Marketing",
+    "count": 11,
+    "pct": 0.5
+   },
+   {
+    "name": "Clothing & Fashion",
+    "count": 5,
+    "pct": 0.2
+   },
+   {
+    "name": "Other",
+    "count": 5,
+    "pct": 0.2
+   },
+   {
+    "name": "Writing",
+    "count": 3,
+    "pct": 0.1
+   },
+   {
+    "name": "Spain",
+    "count": 2,
+    "pct": 0.1
+   },
+   {
+    "name": "Canada",
+    "count": 2,
+    "pct": 0.1
+   },
+   {
+    "name": "India",
+    "count": 2,
+    "pct": 0.1
+   },
+   {
+    "name": "Transportation",
+    "count": 1,
+    "pct": 0.0
+   },
+   {
+    "name": "News",
+    "count": 1,
+    "pct": 0.0
+   },
+   {
+    "name": "Ukraine",
+    "count": 1,
+    "pct": 0.0
+   },
+   {
+    "name": "Singapore",
+    "count": 1,
+    "pct": 0.0
+   },
+   {
+    "name": "Pets",
+    "count": 1,
+    "pct": 0.0
+   },
+   {
+    "name": "Design",
+    "count": 1,
+    "pct": 0.0
+   },
+   {
+    "name": "Content",
+    "count": 1,
+    "pct": 0.0
+   },
+   {
+    "name": "Hiring",
+    "count": 1,
+    "pct": 0.0
+   },
+   {
+    "name": "Games",
+    "count": 1,
+    "pct": 0.0
+   },
+   {
+    "name": "Finance",
+    "count": 1,
+    "pct": 0.0
+   },
+   {
+    "name": "Events",
+    "count": 1,
+    "pct": 0.0
+   }
+  ],
+  "founded_years": [
+   {
+    "year": "1865",
+    "count": 1
+   },
+   {
+    "year": "1937",
+    "count": 1
+   },
+   {
+    "year": "1967",
+    "count": 1
+   },
+   {
+    "year": "1968",
+    "count": 1
+   },
+   {
+    "year": "1974",
+    "count": 2
+   },
+   {
+    "year": "1978",
+    "count": 1
+   },
+   {
+    "year": "1979",
+    "count": 1
+   },
+   {
+    "year": "1981",
+    "count": 1
+   },
+   {
+    "year": "1982",
+    "count": 2
+   },
+   {
+    "year": "1983",
+    "count": 1
+   },
+   {
+    "year": "1984",
+    "count": 1
+   },
+   {
+    "year": "1985",
+    "count": 1
+   },
+   {
+    "year": "1986",
+    "count": 2
+   },
+   {
+    "year": "1987",
+    "count": 1
+   },
+   {
+    "year": "1988",
+    "count": 2
+   },
+   {
+    "year": "1990",
+    "count": 1
+   },
+   {
+    "year": "1991",
+    "count": 1
+   },
+   {
+    "year": "1992",
+    "count": 1
+   },
+   {
+    "year": "1995",
+    "count": 3
+   },
+   {
+    "year": "1996",
+    "count": 5
+   },
+   {
+    "year": "1997",
+    "count": 6
+   },
+   {
+    "year": "1998",
+    "count": 6
+   },
+   {
+    "year": "1999",
+    "count": 7
+   },
+   {
+    "year": "2000",
+    "count": 3
+   },
+   {
+    "year": "2001",
+    "count": 7
+   },
+   {
+    "year": "2002",
+    "count": 10
+   },
+   {
+    "year": "2003",
+    "count": 11
+   },
+   {
+    "year": "2004",
+    "count": 17
+   },
+   {
+    "year": "2005",
+    "count": 17
+   },
+   {
+    "year": "2006",
+    "count": 20
+   },
+   {
+    "year": "2007",
+    "count": 32
+   },
+   {
+    "year": "2008",
+    "count": 27
+   },
+   {
+    "year": "2009",
+    "count": 45
+   },
+   {
+    "year": "2010",
+    "count": 45
+   },
+   {
+    "year": "2011",
+    "count": 65
+   },
+   {
+    "year": "2012",
+    "count": 90
+   },
+   {
+    "year": "2013",
+    "count": 95
+   },
+   {
+    "year": "2014",
+    "count": 120
+   },
+   {
+    "year": "2015",
+    "count": 172
+   },
+   {
+    "year": "2016",
+    "count": 184
+   },
+   {
+    "year": "2017",
+    "count": 231
+   },
+   {
+    "year": "2018",
+    "count": 225
+   },
+   {
+    "year": "2019",
+    "count": 190
+   },
+   {
+    "year": "2020",
+    "count": 185
+   },
+   {
+    "year": "2021",
+    "count": 146
+   },
+   {
+    "year": "2022",
+    "count": 87
+   },
+   {
+    "year": "2023",
+    "count": 70
+   },
+   {
+    "year": "2024",
+    "count": 30
+   },
+   {
+    "year": "2025",
+    "count": 17
+   },
+   {
+    "year": "2026",
+    "count": 6
+   }
+  ],
+  "team": [
+   {
+    "name": "Solo founder",
+    "count": 729,
+    "pct": 32.1
+   },
+   {
+    "name": "Team (2 people)",
+    "count": 196,
+    "pct": 8.6
+   },
+   {
+    "name": "2 co-founders",
+    "count": 166,
+    "pct": 7.3
+   },
+   {
+    "name": "Team (3 people)",
+    "count": 141,
+    "pct": 6.2
+   },
+   {
+    "name": "Team (5 people)",
+    "count": 97,
+    "pct": 4.3
+   },
+   {
+    "name": "Team (4 people)",
+    "count": 89,
+    "pct": 3.9
+   },
+   {
+    "name": "Team (10 people)",
+    "count": 78,
+    "pct": 3.4
+   },
+   {
+    "name": "Team (6 people)",
+    "count": 61,
+    "pct": 2.7
+   },
+   {
+    "name": "Team (8 people)",
+    "count": 61,
+    "pct": 2.7
+   },
+   {
+    "name": "Team (12 people)",
+    "count": 42,
+    "pct": 1.9
+   }
+  ],
+  "start_cost_bands": [
+   {
+    "name": "≥$20K",
+    "count": 514,
+    "pct": 35.4
+   },
+   {
+    "name": "<$1K",
+    "count": 327,
+    "pct": 22.5
+   },
+   {
+    "name": "$1K–5K",
+    "count": 287,
+    "pct": 19.8
+   },
+   {
+    "name": "$5K–20K",
+    "count": 251,
+    "pct": 17.3
+   },
+   {
+    "name": "<$100",
+    "count": 74,
+    "pct": 5.1
+   }
+  ],
+  "solo_score_bands": [
+   {
+    "name": "60–79",
+    "count": 1231,
+    "pct": 52.5
+   },
+   {
+    "name": "40–59",
+    "count": 926,
+    "pct": 39.5
+   },
+   {
+    "name": "80+",
+    "count": 151,
+    "pct": 6.4
+   },
+   {
+    "name": "<40",
+    "count": 38,
+    "pct": 1.6
+   }
+  ],
+  "top_revenue": [
+   {
+    "slug": "carvana-breakdown",
+    "idea": "E-commerce used car retailer",
+    "host": "carvana.com",
+    "revenue": "$1B",
+    "source": "Estimated",
+    "models": "Yield generating products",
+    "growth": "SEO; Press",
+    "solo_score": 60,
+    "url": "https://www.starterstory.com/carvana-breakdown"
+   },
+   {
+    "slug": "anthropic-breakdown",
+    "idea": "Ai safety and research leader",
+    "host": "anthropic.com",
+    "revenue": "$800M",
+    "source": "Estimated",
+    "models": "Brick & mortar",
+    "growth": "Partnerships; Content marketing",
+    "solo_score": 64,
+    "url": "https://www.starterstory.com/anthropic-breakdown"
+   },
+   {
+    "slug": "glovo-food-delivery-and-more-breakdown",
+    "idea": "On-demand delivery app",
+    "host": "glovoapp.com",
+    "revenue": "$300M",
+    "source": "Estimated",
+    "models": "Services",
+    "growth": "Partnerships; Brand collaborations and giveaways",
+    "solo_score": 51,
+    "url": "https://www.starterstory.com/glovo-food-delivery-and-more-breakdown"
+   },
+   {
+    "slug": "hard-money-loans",
+    "idea": "Fast funding for flippers",
+    "host": "anchorloans.com",
+    "revenue": "$100M",
+    "source": "Reported",
+    "models": "Lending",
+    "growth": "Advertising on social media; Word of mouth",
+    "solo_score": 46,
+    "url": "https://www.starterstory.com/hard-money-loans"
+   },
+   {
+    "slug": "monday-com-breakdown",
+    "idea": "AI work management platform",
+    "host": "monday.com",
+    "revenue": "$100M",
+    "source": "Estimated",
+    "models": "Subscription",
+    "growth": "SEO; Advertising on social media",
+    "solo_score": 57,
+    "url": "https://www.starterstory.com/monday-com-breakdown"
+   },
+   {
+    "slug": "mercor-breakdown",
+    "idea": "AI talent recruiting platform",
+    "host": "mercor.com",
+    "revenue": "$80M",
+    "source": "Estimated",
+    "models": "Custom service",
+    "growth": "Word of mouth; Customer Reviews",
+    "solo_score": 62,
+    "url": "https://www.starterstory.com/mercor-breakdown"
+   },
+   {
+    "slug": "reddit-breakdown",
+    "idea": "Community-driven news platform",
+    "host": "reddit.com",
+    "revenue": "$80M",
+    "source": "Estimated",
+    "models": "Advertising",
+    "growth": "Word of mouth; Organic social media",
+    "solo_score": 73,
+    "url": "https://www.starterstory.com/reddit-breakdown"
+   },
+   {
+    "slug": "rippling-breakdown",
+    "idea": "All-in-one hr and it platform",
+    "host": "rippling.com",
+    "revenue": "$80M",
+    "source": "Estimated",
+    "models": "Subscription",
+    "growth": "Outbound; Cold outreach",
+    "solo_score": 73,
+    "url": "https://www.starterstory.com/rippling-breakdown"
+   },
+   {
+    "slug": "remote-community-website",
+    "idea": "Remote work product discovery",
+    "host": "remote.tools",
+    "revenue": "$70M",
+    "source": "Reported",
+    "models": "Newsletter",
+    "growth": "Advertising on social media; Word of mouth",
+    "solo_score": 73,
+    "url": "https://www.starterstory.com/remote-community-website"
+   },
+   {
+    "slug": "how-this-immigrant-entrepreneur-built-a-60m-year-fulfillment-business",
+    "idea": "Ecommerce order fulfillment ",
+    "host": "shipmonk.com",
+    "revenue": "$60M",
+    "source": "Reported",
+    "models": "Productized service",
+    "growth": "Word of mouth; Direct sales",
+    "solo_score": 54,
+    "url": "https://www.starterstory.com/stories/how-this-immigrant-entrepreneur-built-a-60m-year-fulfillment-business"
+   },
+   {
+    "slug": "odoo-s-a-breakdown",
+    "idea": "All-in-one business software",
+    "host": "odoo.com",
+    "revenue": "$50M",
+    "source": "Estimated",
+    "models": "Subscription",
+    "growth": "Word of mouth; Partnerships",
+    "solo_score": 63,
+    "url": "https://www.starterstory.com/odoo-s-a-breakdown"
+   },
+   {
+    "slug": "bombas-breakdown",
+    "idea": "Mission-driven apparel brand",
+    "host": "bombas.com",
+    "revenue": "$30M",
+    "source": "Estimated",
+    "models": "Yield generating products",
+    "growth": "Crowdfunding; Word of mouth",
+    "solo_score": 58,
+    "url": "https://www.starterstory.com/bombas-breakdown"
+   },
+   {
+    "slug": "partech-breakdown",
+    "idea": "Restaurant management software",
+    "host": "partech.com",
+    "revenue": "$30M",
+    "source": "Estimated",
+    "models": "Subscription",
+    "growth": "Product expansion; Partnerships",
+    "solo_score": 47,
+    "url": "https://www.starterstory.com/partech-breakdown"
+   },
+   {
+    "slug": "start-business-hvac-energy-auditing-tools",
+    "idea": "Hvac tools and instruments store",
+    "host": "trutechtools.com",
+    "revenue": "$30M",
+    "source": "Reported",
+    "models": "E-commerce",
+    "growth": "Word of mouth; Pay Per Click Advertising",
+    "solo_score": 58,
+    "url": "https://www.starterstory.com/start-business-hvac-energy-auditing-tools"
+   },
+   {
+    "slug": "vanta-breakdown",
+    "idea": "Automated security compliance platform",
+    "host": "vanta.com",
+    "revenue": "$30M",
+    "source": "Estimated",
+    "models": "Subscription",
+    "growth": "Word of mouth; Outbound",
+    "solo_score": 71,
+    "url": "https://www.starterstory.com/vanta-breakdown"
+   },
+   {
+    "slug": "agentsync-breakdown",
+    "idea": "Insurance agent onboarding solution",
+    "host": "agentsync.io",
+    "revenue": "$20M",
+    "source": "Estimated",
+    "models": "Subscription",
+    "growth": "Content marketing; SEO",
+    "solo_score": 56,
+    "url": "https://www.starterstory.com/agentsync-breakdown"
+   },
+   {
+    "slug": "email-marketing-marketing-automation-small-business-crm",
+    "idea": "Customer experience automation tool",
+    "host": "activecampaign.com",
+    "revenue": "$20M",
+    "source": "Estimated",
+    "models": "One time setup fee",
+    "growth": "Organic social media; Earned media",
+    "solo_score": 67,
+    "url": "https://www.starterstory.com/businesses/email-marketing-marketing-automation-small-business-crm"
+   },
+   {
+    "slug": "filterbuy",
+    "idea": "Pleated air filter service",
+    "host": "filterbuy.com",
+    "revenue": "$20M",
+    "source": "Reported",
+    "models": "E-commerce",
+    "growth": "Direct sales; Email marketing",
+    "solo_score": 66,
+    "url": "https://www.starterstory.com/stories/filterbuy"
+   },
+   {
+    "slug": "flo-health-breakdown",
+    "idea": "AI-powered women's health app",
+    "host": "flo.health",
+    "revenue": "$20M",
+    "source": "Estimated",
+    "models": "Subscription",
+    "growth": "SEO; Organic social media",
+    "solo_score": 58,
+    "url": "https://www.starterstory.com/flo-health-breakdown"
+   },
+   {
+    "slug": "harness-breakdown",
+    "idea": "AI software delivery platform",
+    "host": "harness.io",
+    "revenue": "$20M",
+    "source": "Estimated",
+    "models": "SaaS",
+    "growth": "Direct sales; Partnerships",
+    "solo_score": 58,
+    "url": "https://www.starterstory.com/harness-breakdown"
+   },
+   {
+    "slug": "lovable-breakdown",
+    "idea": "AI app builder platform",
+    "host": "lovable.dev",
+    "revenue": "$20M",
+    "source": "Estimated",
+    "models": "Subscription",
+    "growth": "Referral Program; Online Community",
+    "solo_score": 84,
+    "url": "https://www.starterstory.com/lovable-breakdown"
+   },
+   {
+    "slug": "pendo-breakdown",
+    "idea": "AI product experience platform",
+    "host": "pendo.io",
+    "revenue": "$20M",
+    "source": "Estimated",
+    "models": "E-commerce",
+    "growth": "Direct sales; Customer Reviews",
+    "solo_score": 54,
+    "url": "https://www.starterstory.com/pendo-breakdown"
+   },
+   {
+    "slug": "allbirds-breakdown",
+    "idea": "Sustainable footwear brand",
+    "host": "allbirds.com",
+    "revenue": "$10M",
+    "source": "Estimated",
+    "models": "One time setup fee",
+    "growth": "Word of mouth; Press",
+    "solo_score": 60,
+    "url": "https://www.starterstory.com/allbirds-breakdown"
+   },
+   {
+    "slug": "brumate",
+    "idea": "Insulated beverage containers",
+    "host": "brumate.com",
+    "revenue": "$10M",
+    "source": "Reported",
+    "models": "E-commerce",
+    "growth": "Advertising on social media; Email marketing",
+    "solo_score": 62,
+    "url": "https://www.starterstory.com/stories/brumate"
+   },
+   {
+    "slug": "davis-smith",
+    "idea": "Sustainable outdoor gear",
+    "host": "cotopaxi.com",
+    "revenue": "$10M",
+    "source": "Estimated",
+    "models": "Subscription",
+    "growth": "Advertising on social media; Word of mouth",
+    "solo_score": 52,
+    "url": "https://www.starterstory.com/davis-smith"
+   },
+   {
+    "slug": "everyday-carry-essentials",
+    "idea": "Premium everyday carry gear",
+    "host": "everyman.co",
+    "revenue": "$10M",
+    "source": "Reported",
+    "models": "E-commerce",
+    "growth": "Advertising on social media; Email marketing",
+    "solo_score": 61,
+    "url": "https://www.starterstory.com/everyday-carry-essentials"
+   },
+   {
+    "slug": "how-we-launched-and-grew-a-party-punch-beverage-to-3m-year",
+    "idea": "Portable party punch beverage",
+    "host": "beatboxbeverages.com",
+    "revenue": "$10M",
+    "source": "Reported",
+    "models": "Retail distribution",
+    "growth": "Word of mouth; Advertising on social media",
+    "solo_score": 46,
+    "url": "https://www.starterstory.com/stories/how-we-launched-and-grew-a-party-punch-beverage-to-3m-year"
+   },
+   {
+    "slug": "i-was-too-young-to-drive-but-started-my-business-anyway-now-we-re-approaching-200m-year",
+    "idea": "High-performance computer upgrades",
+    "host": "owc.com",
+    "revenue": "$10M",
+    "source": "Reported",
+    "models": "E-commerce",
+    "growth": "Word of mouth; Advertising on social media",
+    "solo_score": 50,
+    "url": "https://www.starterstory.com/stories/i-was-too-young-to-drive-but-started-my-business-anyway-now-we-re-approaching-200m-year"
+   },
+   {
+    "slug": "luxury-yacht-rental-dubai-yacht-charter-elite-rentals",
+    "idea": "Luxury yacht and car rentals",
+    "host": "eliterentalsdubai.com",
+    "revenue": "$10M",
+    "source": "Reported",
+    "models": "Rental",
+    "growth": "Facebook Community; Pay Per Click Advertising",
+    "solo_score": 58,
+    "url": "https://www.starterstory.com/stories/luxury-yacht-rental-dubai-yacht-charter-elite-rentals"
+   },
+   {
+    "slug": "whop-breakdown",
+    "idea": "Platform for digital entrepreneurs",
+    "host": "whop.com",
+    "revenue": "$10M",
+    "source": "Estimated",
+    "models": "Repeat customers",
+    "growth": "Email marketing; LinkedIn",
+    "solo_score": 63,
+    "url": "https://www.starterstory.com/whop-breakdown"
+   }
+  ],
+  "top_solo": [
+   {
+    "slug": "benchmarkit-ai",
+    "idea": "AI SaaS benchmarking database",
+    "host": "benchmarkit.ai",
+    "revenue": "$80K",
+    "models": "SaaS",
+    "growth": "LinkedIn Content",
+    "solo_score": 100,
+    "url": "https://www.starterstory.com/businesses/benchmarkit-ai"
+   },
+   {
+    "slug": "boloforms",
+    "idea": "Digital signing app",
+    "host": "boloforms.com",
+    "revenue": "$80K",
+    "models": "SaaS",
+    "growth": "Organic network effect",
+    "solo_score": 100,
+    "url": "https://www.starterstory.com/businesses/boloforms"
+   },
+   {
+    "slug": "policymedical",
+    "idea": "Healthcare policy management software",
+    "host": "policymedical.com",
+    "revenue": "$200K",
+    "models": "SaaS",
+    "growth": "Content marketing",
+    "solo_score": 98,
+    "url": "https://www.starterstory.com/businesses/policymedical"
+   },
+   {
+    "slug": "bizness-apps",
+    "idea": "DIY mobile app builder",
+    "host": "biznessapps.com",
+    "revenue": "$800K",
+    "models": "SaaS",
+    "growth": "Press",
+    "solo_score": 96,
+    "url": "https://www.starterstory.com/businesses/bizness-apps"
+   },
+   {
+    "slug": "influencer-and-blogger-marketing-outreach-software",
+    "idea": "SaaS influencer outreach tool",
+    "host": "ninjaoutreach.com",
+    "revenue": "$30K",
+    "models": "SaaS",
+    "growth": "Podcasts",
+    "solo_score": 96,
+    "url": "https://www.starterstory.com/businesses/influencer-and-blogger-marketing-outreach-software"
+   },
+   {
+    "slug": "paperless-pipeline",
+    "idea": "Real estate transaction software",
+    "host": "paperlesspipeline.com",
+    "revenue": "$30K",
+    "models": "SaaS",
+    "growth": "",
+    "solo_score": 96,
+    "url": "https://www.starterstory.com/businesses/paperless-pipeline"
+   },
+   {
+    "slug": "hittail",
+    "idea": "Long tail keyword tool",
+    "host": "hittail.com",
+    "revenue": "$20K",
+    "models": "Subscription",
+    "growth": "SEO",
+    "solo_score": 96,
+    "url": "https://www.starterstory.com/businesses/hittail"
+   },
+   {
+    "slug": "attributer",
+    "idea": "Crm marketing attribution tool",
+    "host": "attributer.io",
+    "revenue": "$100K",
+    "models": "Subscription",
+    "growth": "SEO",
+    "solo_score": 95,
+    "url": "https://www.starterstory.com/stories/attributer"
+   },
+   {
+    "slug": "mysignature-84b72d95-8f5a-474d-aeb0-f295e20dddcf",
+    "idea": "Email signature marketing hub",
+    "host": "mysignature.io",
+    "revenue": "$60K",
+    "models": "Subscription",
+    "growth": "SEO",
+    "solo_score": 93,
+    "url": "https://www.starterstory.com/stories/mysignature-84b72d95-8f5a-474d-aeb0-f295e20dddcf"
+   },
+   {
+    "slug": "customers-ai-breakdown",
+    "idea": "AI sales outreach platform",
+    "host": "customers.ai",
+    "revenue": "$80K",
+    "models": "SaaS",
+    "growth": "Content marketing; SEO",
+    "solo_score": 90,
+    "url": "https://www.starterstory.com/customers-ai-breakdown"
+   },
+   {
+    "slug": "bankstatementconverter",
+    "idea": "PDF to Excel converter",
+    "host": "bankstatementconverter.com",
+    "revenue": "$40K",
+    "models": "Subscription",
+    "growth": "Word of mouth; Referral Program",
+    "solo_score": 90,
+    "url": "https://www.starterstory.com/businesses/bankstatementconverter"
+   },
+   {
+    "slug": "crhq",
+    "idea": "AI agent harness platform",
+    "host": "crhq.ai",
+    "revenue": "$20K",
+    "models": "SaaS",
+    "growth": "Testimonials",
+    "solo_score": 90,
+    "url": "https://www.starterstory.com/businesses/crhq"
+   },
+   {
+    "slug": "data-fetcher",
+    "idea": "No-code Airtable API importer",
+    "host": "datafetcher.com",
+    "revenue": "$20K",
+    "models": "Freemium",
+    "growth": "Word of mouth; Email marketing",
+    "solo_score": 90,
+    "url": "https://www.starterstory.com/businesses/data-fetcher"
+   },
+   {
+    "slug": "neural-frames",
+    "idea": "Ai music video generator",
+    "host": "neuralframes.com",
+    "revenue": "$20K",
+    "models": "Subscription",
+    "growth": "Affiliate program; Word of mouth",
+    "solo_score": 90,
+    "url": "https://www.starterstory.com/stories/neural-frames"
+   },
+   {
+    "slug": "story-short",
+    "idea": "StoryShort",
+    "host": "storyshort.ai",
+    "revenue": "$20K",
+    "models": "SaaS",
+    "growth": "SEO",
+    "solo_score": 90,
+    "url": "https://www.starterstory.com/businesses/story-short"
+   },
+   {
+    "slug": "justin-welsh",
+    "idea": "Solopreneur knowledge courses",
+    "host": "justinwelsh.me",
+    "revenue": "$200K",
+    "models": "Digital Products & Courses",
+    "growth": "Word of mouth; Brand Authenticity",
+    "solo_score": 89,
+    "url": "https://www.starterstory.com/stories/justin-welsh"
+   },
+   {
+    "slug": "castanet",
+    "idea": "Linkedin outreach automation",
+    "host": "gocastanet.com",
+    "revenue": "$60K",
+    "models": "SaaS",
+    "growth": "Affiliate program; Advertising on social media",
+    "solo_score": 89,
+    "url": "https://www.starterstory.com/stories/castanet"
+   },
+   {
+    "slug": "edit-video-online",
+    "idea": "AI video creation platform",
+    "host": "veed.io",
+    "revenue": "$3M",
+    "models": "Subscription",
+    "growth": "SEO; How-To-Guide Content",
+    "solo_score": 88,
+    "url": "https://www.starterstory.com/edit-video-online"
+   },
+   {
+    "slug": "kolbo-ai",
+    "idea": "AI creative workspace",
+    "host": "kolbo.ai",
+    "revenue": "$50K",
+    "models": "SaaS",
+    "growth": "SEO; Video content",
+    "solo_score": 88,
+    "url": "https://www.starterstory.com/businesses/kolbo-ai"
+   },
+   {
+    "slug": "liinks-supercharge-your-link-in-bio",
+    "idea": "Link-in-bio page builder",
+    "host": "liinks.co",
+    "revenue": "$30K",
+    "models": "Subscription",
+    "growth": "Pay Per Click Advertising; Referral Program",
+    "solo_score": 88,
+    "url": "https://www.starterstory.com/businesses/liinks-supercharge-your-link-in-bio"
+   },
+   {
+    "slug": "browserless",
+    "idea": "Cloud headless browser service",
+    "host": "browserless.io",
+    "revenue": "$300K",
+    "models": "SaaS",
+    "growth": "Word of mouth; SEO",
+    "solo_score": 87,
+    "url": "https://www.starterstory.com/businesses/browserless"
+   },
+   {
+    "slug": "my-affiliate-marketing-business-earns-500k-year-profit-no-employees",
+    "idea": "Affiliate marketing training hub",
+    "host": "buildapreneur.com",
+    "revenue": "$80K",
+    "models": "Digital Products & Courses",
+    "growth": "Affiliate program; Facebook Community",
+    "solo_score": 87,
+    "url": "https://www.starterstory.com/stories/my-affiliate-marketing-business-earns-500k-year-profit-no-employees"
+   },
+   {
+    "slug": "notionforms",
+    "idea": "Notion form builder tool",
+    "host": "noteforms.com",
+    "revenue": "$40K",
+    "models": "SaaS",
+    "growth": "Word of mouth; SEO",
+    "solo_score": 87,
+    "url": "https://www.starterstory.com/stories/notionforms"
+   },
+   {
+    "slug": "excelformulabot",
+    "idea": "AI Excel formula generator",
+    "host": "betteranalyst.com",
+    "revenue": "$30K",
+    "models": "SaaS",
+    "growth": "Word of mouth; Brand Authenticity",
+    "solo_score": 87,
+    "url": "https://www.starterstory.com/businesses/excelformulabot"
+   },
+   {
+    "slug": "knowledgeowl-breakdown",
+    "idea": "Knowledge base software",
+    "host": "knowledgeowl.com",
+    "revenue": "$20K",
+    "models": "Subscription",
+    "growth": "SEO; Organic social media",
+    "solo_score": 87,
+    "url": "https://www.starterstory.com/knowledgeowl-breakdown"
+   },
+   {
+    "slug": "pathpages",
+    "idea": "Notion template marketplace",
+    "host": "pathpages.com",
+    "revenue": "$20K",
+    "models": "Digital downloads",
+    "growth": "Facebook Community; Email marketing",
+    "solo_score": 87,
+    "url": "https://www.starterstory.com/stories/pathpages"
+   },
+   {
+    "slug": "tourist-visa-information",
+    "idea": "Visa requirements lookup tool",
+    "host": "visalist.io",
+    "revenue": "$20K",
+    "models": "Ads",
+    "growth": "SEO; Organic social media",
+    "solo_score": 87,
+    "url": "https://www.starterstory.com/tourist-visa-information"
+   },
+   {
+    "slug": "lychee",
+    "idea": "Data visualization platform",
+    "host": "lycheedata.com",
+    "revenue": "$10K",
+    "models": "Subscription",
+    "growth": "Word of mouth; Email marketing",
+    "solo_score": 87,
+    "url": "https://www.starterstory.com/stories/lychee"
+   },
+   {
+    "slug": "writestack",
+    "idea": "Substack Notes scheduling tool",
+    "host": "writestack.io",
+    "revenue": "$10K",
+    "models": "SaaS",
+    "growth": "Cold outreach; Partnerships",
+    "solo_score": 87,
+    "url": "https://www.starterstory.com/businesses/writestack"
+   },
+   {
+    "slug": "emini-academy",
+    "idea": "Day trading education platform",
+    "host": "eminiacademy.com",
+    "revenue": "$100K",
+    "models": "Digital Products & Courses",
+    "growth": "",
+    "solo_score": 86,
+    "url": "https://www.starterstory.com/businesses/emini-academy"
+   }
+  ]
+ },
+ "explore_cases": {
+  "n": 573,
+  "reads_sum": 9882859,
+  "reads_median": 11117,
+  "top_reads": [
+   {
+    "slug": "software-for-fitness-centers",
+    "title": "How I Created A Software To Manage Gyms And Reached $100K/Month In Revenue",
+    "reads": 247254,
+    "revenue": "$800K/mo",
+    "start_cost": null,
+    "meta": "software · saas · El Segundo, California, USA",
+    "url": "https://www.starterstory.com/software-for-fitness-centers"
+   },
+   {
+    "slug": "how-i-started-a-seven-figure-supplements-business",
+    "title": "How I Started A Seven-Figure Supplements Business",
+    "reads": 240913,
+    "revenue": "$300K/mo",
+    "start_cost": "$1K to start",
+    "meta": "ecommerce · health · Kansas City, MO, USA",
+    "url": "https://www.starterstory.com/stories/how-i-started-a-seven-figure-supplements-business"
+   },
+   {
+    "slug": "brumate",
+    "title": "I Grew A Drinkware Brand To $1.1M/Month At 23 Years Old",
+    "reads": 169246,
+    "revenue": "$10M/mo",
+    "start_cost": "$5K to start",
+    "meta": "ecommerce · home · Denver, Colorado, USA",
+    "url": "https://www.starterstory.com/stories/brumate"
+   },
+   {
+    "slug": "start-hot-sauce-brand",
+    "title": "How We Started A Successful Hot Sauce Brand",
+    "reads": 125534,
+    "revenue": "$2K/mo",
+    "start_cost": null,
+    "meta": "ecommerce · food · Raleigh",
+    "url": "https://www.starterstory.com/start-hot-sauce-brand"
+   },
+   {
+    "slug": "how-i-conquered-my-alcoholism-and-built-a-non-alcoholic-beverage-brand",
+    "title": "How I Conquered My Alcoholism And Built A Non-Alcoholic Beverage Brand",
+    "reads": 111867,
+    "revenue": "$5K/mo",
+    "start_cost": null,
+    "meta": "ecommerce · food · Portland, Oregon, USA",
+    "url": "https://www.starterstory.com/stories/how-i-conquered-my-alcoholism-and-built-a-non-alcoholic-beverage-brand"
+   },
+   {
+    "slug": "how-to-start-escort-service",
+    "title": "How I Started An Escort Service At 21 That Now Generates $200K/Month",
+    "reads": 91864,
+    "revenue": "$300K/mo",
+    "start_cost": "$5K to start",
+    "meta": "services · other · Amsterdam, Nederland",
+    "url": "https://www.starterstory.com/how-to-start-escort-service"
+   },
+   {
+    "slug": "how-i-grew-my-online-booze-business-to-270k-month",
+    "title": "How I Grew My Online Booze Business to $270K/Month",
+    "reads": 85325,
+    "revenue": "$300K/mo",
+    "start_cost": null,
+    "meta": "ecommerce · food · New York, USA",
+    "url": "https://www.starterstory.com/stories/how-i-grew-my-online-booze-business-to-270k-month"
+   },
+   {
+    "slug": "how-to-start-a-candle-business",
+    "title": "How I Started A $20K/Month Southern Inspired Candle Business",
+    "reads": 81198,
+    "revenue": "$100K/mo",
+    "start_cost": null,
+    "meta": "ecommerce · home · Raeford, North Carolina, USA",
+    "url": "https://www.starterstory.com/how-to-start-a-candle-business"
+   },
+   {
+    "slug": "starting-a-bed-sheet-business-making-600k-in-first-8-months",
+    "title": "Starting A Bed Sheet Business Making $600K In First 8 Months",
+    "reads": 78328,
+    "revenue": "$200K/mo",
+    "start_cost": null,
+    "meta": "ecommerce · home · Denver, Colorado, USA",
+    "url": "https://www.starterstory.com/stories/starting-a-bed-sheet-business-making-600k-in-first-8-months"
+   },
+   {
+    "slug": "how-to-sell-solar-energy",
+    "title": "How I Started A $600K/Month Company Selling Low Cost Solar Energy",
+    "reads": 74242,
+    "revenue": "$600K/mo",
+    "start_cost": null,
+    "meta": "ecommerce · home · California, USA",
+    "url": "https://www.starterstory.com/how-to-sell-solar-energy"
+   },
+   {
+    "slug": "how-to-sell-productivity-planners",
+    "title": "How I Started A $12K/Month Business Selling Productivity Planners Online",
+    "reads": 71862,
+    "revenue": "$20K/mo",
+    "start_cost": null,
+    "meta": "ecommerce · productivity · Hobart, Tasmania, Australia",
+    "url": "https://www.starterstory.com/how-to-sell-productivity-planners"
+   },
+   {
+    "slug": "sweatpants-overalls-how-i-turned-a-silly-idea-into-a-viral-brand",
+    "title": "How I Turned A Silly Idea Into A $1M+ Brand",
+    "reads": 69360,
+    "revenue": "$300K/mo",
+    "start_cost": null,
+    "meta": "ecommerce · fashion · New York, New York, USA",
+    "url": "https://www.starterstory.com/stories/sweatpants-overalls-how-i-turned-a-silly-idea-into-a-viral-brand"
+   },
+   {
+    "slug": "excelformulabot",
+    "title": "I Turned My Side Project into A $26K/Month SaaS Tool",
+    "reads": 64333,
+    "revenue": "$30K/mo",
+    "start_cost": "$200 to start",
+    "meta": "software · saas · Orlando, FL, USA",
+    "url": "https://www.starterstory.com/stories/excelformulabot"
+   },
+   {
+    "slug": "start-online-business-malaysia",
+    "title": "How I Started A $60K/Month Online Business From Malaysia",
+    "reads": 62552,
+    "revenue": "$60K/mo",
+    "start_cost": null,
+    "meta": "ecommerce · other · Kuala Lumpur, Malaysia",
+    "url": "https://www.starterstory.com/start-online-business-malaysia"
+   },
+   {
+    "slug": "how-to-start-junk-removal-company",
+    "title": "How I Started A $18K/Month Junk Removal Company Before Graduating From College",
+    "reads": 61745,
+    "revenue": "$30K/mo",
+    "start_cost": "$2K to start",
+    "meta": "services · home · Pennsylvania, USA",
+    "url": "https://www.starterstory.com/how-to-start-junk-removal-company"
+   },
+   {
+    "slug": "how-i-started-a-1m-year-moving-company-at-19-years-old",
+    "title": "How I Started A $1M/Year Moving Company At 19 Years Old",
+    "reads": 59917,
+    "revenue": "$200K/mo",
+    "start_cost": "$20K to start",
+    "meta": "services · home · Chandler, Arizona, USA",
+    "url": "https://www.starterstory.com/stories/how-i-started-a-1m-year-moving-company-at-19-years-old"
+   },
+   {
+    "slug": "why-not-making-a-deal-on-shark-tank-was-the-best-thing-that-ever-happened",
+    "title": "Why Not Making A Deal On Shark Tank Was The Best Thing That Ever Happened",
+    "reads": 59156,
+    "revenue": null,
+    "start_cost": null,
+    "meta": "software · other · San Francisco, California, USA",
+    "url": "https://www.starterstory.com/stories/why-not-making-a-deal-on-shark-tank-was-the-best-thing-that-ever-happened"
+   },
+   {
+    "slug": "successful-painting-art-business",
+    "title": "How I Turned My Hobby For Painting Into A Successful Art Business",
+    "reads": 58111,
+    "revenue": "$4K/mo",
+    "start_cost": null,
+    "meta": "ecommerce · art · Plano, Texas, USA",
+    "url": "https://www.starterstory.com/successful-painting-art-business"
+   },
+   {
+    "slug": "beardbrand",
+    "title": "Starting a Beard Branded Store Earning Over $100k/mo",
+    "reads": 56711,
+    "revenue": "$100K/mo",
+    "start_cost": null,
+    "meta": "ecommerce · ecommerce · Austin, Texas, USA",
+    "url": "https://www.starterstory.com/beardbrand"
+   },
+   {
+    "slug": "how-a-teacher-started-a-successful-handmade-jewelry-business-online",
+    "title": "How A Teacher Started A Successful Handmade Jewelry Business Online",
+    "reads": 53203,
+    "revenue": "$3K/mo",
+    "start_cost": null,
+    "meta": "ecommerce · jewelry · Queenstown, New Zealand",
+    "url": "https://www.starterstory.com/stories/how-a-teacher-started-a-successful-handmade-jewelry-business-online"
+   },
+   {
+    "slug": "how-i-stumbled-into-a-300k-business-framing-tweets",
+    "title": "How I Stumbled Into A $300K Business Framing Tweets",
+    "reads": 52978,
+    "revenue": "$30K/mo",
+    "start_cost": "$1K to start",
+    "meta": "ecommerce · art · Amsterdam, Netherlands",
+    "url": "https://www.starterstory.com/stories/how-i-stumbled-into-a-300k-business-framing-tweets"
+   },
+   {
+    "slug": "i-built-a-300k-year-vue-js-component-library",
+    "title": "I Built A $300K/Year Vue.js Component Library",
+    "reads": 52966,
+    "revenue": "$30K/mo",
+    "start_cost": null,
+    "meta": "software · other · Fort Worth, TX, USA",
+    "url": "https://www.starterstory.com/stories/i-built-a-300k-year-vue-js-component-library"
+   },
+   {
+    "slug": "how-i-coded-a-website-plugin-making-600-per-month",
+    "title": "How I Coded A Website Plugin Making $600 Per Month",
+    "reads": 52634,
+    "revenue": "$600/mo",
+    "start_cost": null,
+    "meta": "software · ecommerce · Yokohama, Japan",
+    "url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month"
+   },
+   {
+    "slug": "justin-welsh",
+    "title": "How Justin Welsh Built A $2M Solopreneur Empire",
+    "reads": 52614,
+    "revenue": "$200K/mo",
+    "start_cost": "$1K to start",
+    "meta": "ecommerce · education · Accord, NY, USA",
+    "url": "https://www.starterstory.com/stories/justin-welsh"
+   },
+   {
+    "slug": "start-boxer-briefs-brand",
+    "title": "How We Built A Boxer Briefs Brand To $5K/Month With Zero Experience",
+    "reads": 52343,
+    "revenue": "$5K/mo",
+    "start_cost": null,
+    "meta": "ecommerce · fashion · Toronto, Ontario, Canada",
+    "url": "https://www.starterstory.com/start-boxer-briefs-brand"
+   },
+   {
+    "slug": "how-i-grinded-for-years-to-build-6m-year-bare-performance-nutrition",
+    "title": "How An Active Duty Soldier Built $6M/Year Bare Performance Nutrition",
+    "reads": 51588,
+    "revenue": "$4M/mo",
+    "start_cost": "$20K to start",
+    "meta": "ecommerce · health · Austin, Texas, USA",
+    "url": "https://www.starterstory.com/stories/how-i-grinded-for-years-to-build-6m-year-bare-performance-nutrition"
+   },
+   {
+    "slug": "connect-with-growth-mentors",
+    "title": "How I Launched A $5K/Month Platform To Connect With Growth Mentors",
+    "reads": 51497,
+    "revenue": "$300K/mo",
+    "start_cost": null,
+    "meta": "services · marketing · Albuquerque, New Mexico, USA",
+    "url": "https://www.starterstory.com/connect-with-growth-mentors"
+   },
+   {
+    "slug": "how-i-started-an-seo-agency-for-lawyers-generating-3-6m-year",
+    "title": "How I Started An SEO Agency For Lawyers Generating $3.6M/Year",
+    "reads": 49852,
+    "revenue": "$3M/mo",
+    "start_cost": null,
+    "meta": "services · other · Fairview Heights, Illinois, USA",
+    "url": "https://www.starterstory.com/stories/how-i-started-an-seo-agency-for-lawyers-generating-3-6m-year"
+   },
+   {
+    "slug": "how-to-start-web-development-agency",
+    "title": "How I Started A $750K/Year Web Development Agency",
+    "reads": 47666,
+    "revenue": "$100K/mo",
+    "start_cost": "$10K to start",
+    "meta": "software · marketing · New York/Copenhagen",
+    "url": "https://www.starterstory.com/how-to-start-web-development-agency"
+   },
+   {
+    "slug": "start-meal-prep-delivery-business",
+    "title": "How We Started A Meal Prep Delivery Business And Did $1.8M In Sales",
+    "reads": 47419,
+    "revenue": "$60K/mo",
+    "start_cost": "$500 to start",
+    "meta": "ecommerce · food · Little Rock, Arkansas, USA",
+    "url": "https://www.starterstory.com/start-meal-prep-delivery-business"
+   }
+  ],
+  "tags": [
+   {
+    "name": "Word of mouth",
+    "count": 351,
+    "pct": 61.3
+   },
+   {
+    "name": "Advertising on social media",
+    "count": 175,
+    "pct": 30.5
+   },
+   {
+    "name": "SEO",
+    "count": 126,
+    "pct": 22.0
+   },
+   {
+    "name": "Direct sales",
+    "count": 97,
+    "pct": 16.9
+   },
+   {
+    "name": "Email marketing",
+    "count": 92,
+    "pct": 16.1
+   },
+   {
+    "name": "Shopify",
+    "count": 83,
+    "pct": 14.5
+   },
+   {
+    "name": "Affiliate program",
+    "count": 72,
+    "pct": 12.6
+   },
+   {
+    "name": "Amazon",
+    "count": 63,
+    "pct": 11.0
+   },
+   {
+    "name": "Pay Per Click Advertising",
+    "count": 50,
+    "pct": 8.7
+   },
+   {
+    "name": "Instagram",
+    "count": 48,
+    "pct": 8.4
+   },
+   {
+    "name": "MailChimp",
+    "count": 45,
+    "pct": 7.9
+   },
+   {
+    "name": "YouTube",
+    "count": 44,
+    "pct": 7.7
+   },
+   {
+    "name": "Twitter",
+    "count": 38,
+    "pct": 6.6
+   },
+   {
+    "name": "Slack",
+    "count": 33,
+    "pct": 5.8
+   },
+   {
+    "name": "Brand Authenticity",
+    "count": 31,
+    "pct": 5.4
+   },
+   {
+    "name": "WooCommerce",
+    "count": 26,
+    "pct": 4.5
+   },
+   {
+    "name": "Etsy",
+    "count": 25,
+    "pct": 4.4
+   },
+   {
+    "name": "Klaviyo",
+    "count": 24,
+    "pct": 4.2
+   },
+   {
+    "name": "Facebook Community",
+    "count": 23,
+    "pct": 4.0
+   },
+   {
+    "name": "Organic social media",
+    "count": 19,
+    "pct": 3.3
+   }
+  ],
+  "types": [
+   {
+    "name": "ecommerce",
+    "count": 194,
+    "pct": 33.9
+   },
+   {
+    "name": "software",
+    "count": 153,
+    "pct": 26.7
+   },
+   {
+    "name": "services",
+    "count": 151,
+    "pct": 26.4
+   },
+   {
+    "name": "publication",
+    "count": 73,
+    "pct": 12.7
+   },
+   {
+    "name": "home",
+    "count": 1,
+    "pct": 0.2
+   },
+   {
+    "name": "pets",
+    "count": 1,
+    "pct": 0.2
+   }
+  ],
+  "categories": [
+   {
+    "name": "other",
+    "count": 19,
+    "pct": 3.3
+   },
+   {
+    "name": "marketing",
+    "count": 19,
+    "pct": 3.3
+   },
+   {
+    "name": "technology",
+    "count": 19,
+    "pct": 3.3
+   },
+   {
+    "name": "finance",
+    "count": 18,
+    "pct": 3.1
+   },
+   {
+    "name": "fashion",
+    "count": 17,
+    "pct": 3.0
+   },
+   {
+    "name": "home",
+    "count": 17,
+    "pct": 3.0
+   },
+   {
+    "name": "art",
+    "count": 16,
+    "pct": 2.8
+   },
+   {
+    "name": "beauty",
+    "count": 16,
+    "pct": 2.8
+   },
+   {
+    "name": "food",
+    "count": 16,
+    "pct": 2.8
+   },
+   {
+    "name": "productivity",
+    "count": 16,
+    "pct": 2.8
+   },
+   {
+    "name": "coaching",
+    "count": 15,
+    "pct": 2.6
+   },
+   {
+    "name": "education",
+    "count": 15,
+    "pct": 2.6
+   },
+   {
+    "name": "games",
+    "count": 15,
+    "pct": 2.6
+   },
+   {
+    "name": "health",
+    "count": 15,
+    "pct": 2.6
+   },
+   {
+    "name": "outdoor",
+    "count": 15,
+    "pct": 2.6
+   }
+  ]
+ },
+ "stories_detail": {
+  "n": 177,
+  "categories": [
+   {
+    "name": "other",
+    "count": 28,
+    "pct": 15.8
+   },
+   {
+    "name": "fashion",
+    "count": 21,
+    "pct": 11.9
+   },
+   {
+    "name": "home",
+    "count": 21,
+    "pct": 11.9
+   },
+   {
+    "name": "beauty",
+    "count": 16,
+    "pct": 9.0
+   },
+   {
+    "name": "food",
+    "count": 15,
+    "pct": 8.5
+   },
+   {
+    "name": "health",
+    "count": 13,
+    "pct": 7.3
+   },
+   {
+    "name": "outdoor",
+    "count": 8,
+    "pct": 4.5
+   },
+   {
+    "name": "accessories",
+    "count": 7,
+    "pct": 4.0
+   },
+   {
+    "name": "jewelry",
+    "count": 6,
+    "pct": 3.4
+   },
+   {
+    "name": "games",
+    "count": 6,
+    "pct": 3.4
+   },
+   {
+    "name": "marketing",
+    "count": 5,
+    "pct": 2.8
+   },
+   {
+    "name": "art",
+    "count": 5,
+    "pct": 2.8
+   },
+   {
+    "name": "gifts",
+    "count": 4,
+    "pct": 2.3
+   },
+   {
+    "name": "pets",
+    "count": 4,
+    "pct": 2.3
+   },
+   {
+    "name": "saas",
+    "count": 3,
+    "pct": 1.7
+   },
+   {
+    "name": "productivity",
+    "count": 2,
+    "pct": 1.1
+   },
+   {
+    "name": "social_media",
+    "count": 2,
+    "pct": 1.1
+   },
+   {
+    "name": "travel",
+    "count": 2,
+    "pct": 1.1
+   },
+   {
+    "name": "seo",
+    "count": 1,
+    "pct": 0.6
+   },
+   {
+    "name": "?",
+    "count": 1,
+    "pct": 0.6
+   }
+  ],
+  "started_years": [
+   {
+    "year": "1982",
+    "count": 1
+   },
+   {
+    "year": "1983",
+    "count": 1
+   },
+   {
+    "year": "2003",
+    "count": 1
+   },
+   {
+    "year": "2004",
+    "count": 1
+   },
+   {
+    "year": "2006",
+    "count": 2
+   },
+   {
+    "year": "2007",
+    "count": 3
+   },
+   {
+    "year": "2008",
+    "count": 3
+   },
+   {
+    "year": "2009",
+    "count": 5
+   },
+   {
+    "year": "2010",
+    "count": 4
+   },
+   {
+    "year": "2011",
+    "count": 6
+   },
+   {
+    "year": "2012",
+    "count": 17
+   },
+   {
+    "year": "2013",
+    "count": 17
+   },
+   {
+    "year": "2014",
+    "count": 22
+   },
+   {
+    "year": "2015",
+    "count": 27
+   },
+   {
+    "year": "2016",
+    "count": 23
+   },
+   {
+    "year": "2017",
+    "count": 31
+   },
+   {
+    "year": "2018",
+    "count": 9
+   },
+   {
+    "year": "2019",
+    "count": 1
+   },
+   {
+    "year": "2020",
+    "count": 1
+   }
+  ],
+  "founders": [
+   {
+    "name": "1",
+    "count": 94,
+    "pct": 53.4
+   },
+   {
+    "name": "2",
+    "count": 65,
+    "pct": 36.9
+   },
+   {
+    "name": "3",
+    "count": 10,
+    "pct": 5.7
+   },
+   {
+    "name": "4",
+    "count": 4,
+    "pct": 2.3
+   },
+   {
+    "name": "5",
+    "count": 2,
+    "pct": 1.1
+   },
+   {
+    "name": "8",
+    "count": 1,
+    "pct": 0.6
+   }
+  ],
+  "countries": [
+   {
+    "name": "USA",
+    "count": 123,
+    "pct": 69.9
+   },
+   {
+    "name": "Canada",
+    "count": 15,
+    "pct": 8.5
+   },
+   {
+    "name": "Australia",
+    "count": 8,
+    "pct": 4.5
+   },
+   {
+    "name": "United Kingdom",
+    "count": 8,
+    "pct": 4.5
+   },
+   {
+    "name": "Ireland",
+    "count": 2,
+    "pct": 1.1
+   },
+   {
+    "name": "France",
+    "count": 2,
+    "pct": 1.1
+   },
+   {
+    "name": "South Africa",
+    "count": 2,
+    "pct": 1.1
+   },
+   {
+    "name": "Italy",
+    "count": 2,
+    "pct": 1.1
+   },
+   {
+    "name": "The Netherlands",
+    "count": 2,
+    "pct": 1.1
+   },
+   {
+    "name": "Algonquin",
+    "count": 1,
+    "pct": 0.6
+   },
+   {
+    "name": "Singapore",
+    "count": 1,
+    "pct": 0.6
+   },
+   {
+    "name": "Georgia",
+    "count": 1,
+    "pct": 0.6
+   },
+   {
+    "name": "Belgium",
+    "count": 1,
+    "pct": 0.6
+   },
+   {
+    "name": "Польша",
+    "count": 1,
+    "pct": 0.6
+   },
+   {
+    "name": "UK",
+    "count": 1,
+    "pct": 0.6
+   }
+  ]
+ }
+}

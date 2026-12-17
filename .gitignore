@@ -1,0 +1,10 @@
+# crawl caches / working files (not part of the dataset)
+data_rows.jsonl
+explore_cards.jsonl
+stories_raw.jsonl
+errors.jsonl
+data_queue*.txt
+*_done.txt
+*.log
+__pycache__/
+.DS_Store
