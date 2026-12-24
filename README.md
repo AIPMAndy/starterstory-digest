@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/cover.svg" alt="Starter Story 生意拆解库：4,400+ 真实生意的收入、模式与获客" width="100%">
+<img src="assets/cover.svg" alt="Starter Story 生意拆解库：公开生意的收入、模式与获客" width="100%">
 
 # Starter Story 生意拆解库（开源中文版）
 
-**把 Starter Story 公开的 4,000+ 个真实生意，整理成可搜索、可筛选、可下载的开源数据库：月收入、商业模式、获客渠道、启动成本、solo 评分，附 8 篇中文方法论 + 3 个模板 + 可交互静态网页。**
+**从 Starter Story 公开页面整理了 2,346 条生意样本，做成可搜索、可筛选、可下载的开源数据库：月收入、商业模式、获客渠道、启动成本、solo 评分，附 8 篇中文方法论 + 3 个模板 + 可交互静态网页。**
 
 **作者：AI酋长Andy · [官网 metaver.vip](https://metaver.vip/) · 微信 `AIPMAndy`**
 
@@ -49,7 +49,7 @@
 
 | 你会得到 | 在哪里 |
 |---|---|
-| 一个可搜索、可筛选的生意数据库（2,346 条公开样本，含收入 / 模式 / 渠道 / 客户 / solo 分 / 启动成本） | [index.html](index.html) 在线版 · [data/businesses.csv](data/businesses.csv) · [data/businesses.json](data/businesses.json) |
+| 一个可搜索、可筛选的生意数据库（2,346 条公开样本，含收入 / 模式 / 渠道 / 客户 / solo 分 / 启动成本） | [打开在线数据库](https://aipmandy.github.io/starterstory-digest/#database) · [网页源码](index.html) · [data/businesses.csv](data/businesses.csv) · [data/businesses.json](data/businesses.json) |
 | Explore 案例卡片（类型 / 分类 / 地区 / 收入 / 成本 / 阅读量 / 标签） | [data/explore-cases.csv](data/explore-cases.csv) |
 | Stories 详情页字段（创始人、公司、地点、年份、收入、团队） | [data/stories-detail.csv](data/stories-detail.csv) |
 | 数据统计与口径 | [data/stats.json](data/stats.json) · [docs/03](docs/03-what-the-data-says.md) |
