@@ -145,3 +145,7 @@ python3 scripts/check.py                # 自检
 ## 免责声明
 
 本仓库与 Starter Story、HubSpot 无关联。数据为 2026-12-17 的公开页面快照，可能过期、不完整或不准确；不构成投资、财务或法律建议。如果内容侵犯了你的权利，请开 Issue 联系删除。
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
