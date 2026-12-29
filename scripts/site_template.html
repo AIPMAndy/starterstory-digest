@@ -96,7 +96,7 @@ li{margin:4px 0}
   <div class="wrap">
     <p class="eyebrow">Starter Story Digest · 开源中文数据库</p>
     <h1>Starter Story 生意拆解库</h1>
-    <p class="lede">把 Starter Story 公开的 4,000+ 个真实生意，整理成可搜索、可筛选的开源数据结构：月收入、商业模式、获客渠道、启动成本，以及「单人适配度」评分。</p>
+    <p class="lede">在 $N$ 条公开样本中查看商业模式、获客渠道、收入和单人适配度。数据来自 {{BUILT_AT}} 的公开页面，收入为自报或估算。</p>
     <nav class="top">
       <a href="#database">生意数据库</a>
       <a href="#insights">数据速览</a>
@@ -144,13 +144,20 @@ li{margin:4px 0}
         </table>
       </div>
       <button id="more" type="button">显示更多</button>
-      <p class="note">收录 $N$ 条样本（Starter Story 页面自述共 4,414 个生意）。收入数字为创始人自报（Reported）或平台估算（Estimated），未经独立核实；完整字段见仓库 <a href="data/businesses.csv">data/businesses.csv</a>。</p>
+      <p class="note">收录 $N$ 条样本（Starter Story 页面自述共 {{LISTED}} 个生意）。收入数字为创始人自报（Reported）或平台估算（Estimated），未经独立核实；完整字段见仓库 <a href="data/businesses.csv">data/businesses.csv</a>。</p>
     </div>
   </section>
 
+  <section id="sample-scope"><div class="wrap"><h2>这份数据库能查到多少条生意？</h2>
+<p>{{SCOPE}}</p>
+<p>{{EXAMPLE}}</p>
+<p>评分只用于初筛。字段缺失请标为未知，读取失败请报告文件和原因，只有数据完整且没有命中时才返回 0。</p>
+<p>先看字段说明，再用样本数据复算。引用时保留快照日期、筛选条件和来源。</p>
+<p><a href="data/businesses.json">样本 JSON</a> · <a href="data/stats.json">汇总与来源</a> · <a href="docs/02-data-map.md">字段说明</a> · <a href="docs/03-what-the-data-says.md">统计说明</a> · <a href="llms.txt">阅读导引</a></p></div></section>
+
   <section id="insights">
     <div class="wrap">
-      <h2>数据速览：这 4,400 个生意在告诉我们什么</h2>
+      <h2>$N$ 条样本的渠道与收入分布</h2>
       <p class="sub">下面所有比例来自本仓库抓取到的公开样本；Starter Story 官方页头的统计口径也一并列出。</p>
       {{INSIGHTS_HTML}}
     </div>
@@ -166,7 +173,7 @@ li{margin:4px 0}
         <a class="card" href="https://github.com/AIPMAndy/starterstory-digest/blob/main/docs/03-what-the-data-says.md"><h4>03 · 数据全景</h4><p>收入、模式、渠道、启动成本的真实分布。</p></a>
         <a class="card" href="https://github.com/AIPMAndy/starterstory-digest/blob/main/docs/04-business-models.md"><h4>04 · 商业模式</h4><p>订阅、SaaS、电商、服务、课程……各适合谁。</p></a>
         <a class="card" href="https://github.com/AIPMAndy/starterstory-digest/blob/main/docs/05-growth-channels.md"><h4>05 · 获客渠道</h4><p>SEO、口碑、邮件、社媒——渠道怎么选。</p></a>
-        <a class="card" href="https://github.com/AIPMAndy/starterstory-digest/blob/main/docs/06-idea-selection.md"><h4>06 · 选题筛选</h4><p>四道硬筛选 + 评分表，从 4,400 到 10。</p></a>
+        <a class="card" href="https://github.com/AIPMAndy/starterstory-digest/blob/main/docs/06-idea-selection.md"><h4>06 · 选题筛选</h4><p>用四项条件和评分表筛选候选项目。</p></a>
         <a class="card" href="https://github.com/AIPMAndy/starterstory-digest/blob/main/docs/07-30-day-validation.md"><h4>07 · 30 天验证</h4><p>三个 Gate、证据等级与止损线。</p></a>
         <a class="card" href="https://github.com/AIPMAndy/starterstory-digest/blob/main/docs/08-case-teardowns.md"><h4>08 · 案例拆解</h4><p>12 个公开案例：卖什么、怎么获客、能不能抄。</p></a>
       </div>
@@ -177,7 +184,7 @@ li{margin:4px 0}
     <div class="wrap">
       <h2>常见问题</h2>
       <details open><summary>这个仓库是什么？</summary><p>一份对 <a href="https://www.starterstory.com/explore">starterstory.com/explore</a> 与 <a href="https://www.starterstory.com/data">starterstory.com/data</a> 公开内容的开源中文消化：结构化数据（CSV/JSON）+ 方法论文档 + 可交互的静态网页。不是 Starter Story 官方项目。</p></details>
-      <details><summary>数据从哪里来，靠谱吗？</summary><p>2026-12-17 抓取自 Starter Story 公开页面与 sitemap，共整理 3 份数据集：生意数据库（4,414 个生意中的公开样本）、Explore 案例卡片、Stories 详情页。<strong>收入数字是创始人自报（Reported）或平台估算（Estimated）</strong>，未经独立核实；样本是公开页面可见部分，非随机抽样。</p></details>
+      <details><summary>数据从哪里来，靠谱吗？</summary><p>{{BUILT_AT}} 抓取自 Starter Story 公开页面与 sitemap，共整理 3 份数据集：生意数据库（$N$ 条公开样本）、Explore 案例卡片、Stories 详情页。<strong>收入数字是创始人自报（Reported）或平台估算（Estimated）</strong>，未经独立核实；样本是公开页面可见部分，非随机抽样。</p></details>
       <details><summary>可以拿去做商业项目吗？</summary><p>数据是事实性信息，整理与代码以 MIT / CC BY 4.0 开源，请保留来源链接与署名。Starter Story 的原文章受版权保护，本仓库不收录原文正文，只保留链接与事实字段。</p></details>
       <details><summary>我能复制这些生意吗？</summary><p>不能。数据只能帮你缩小范围、看清结构和渠道，不能替代自己的验证。请读 <a href="https://github.com/AIPMAndy/starterstory-digest/blob/main/docs/06-idea-selection.md">06 · 选题筛选</a> 和 <a href="https://github.com/AIPMAndy/starterstory-digest/blob/main/docs/07-30-day-validation.md">07 · 30 天验证</a>，用证据说话。</p></details>
       <details><summary>怎么更新数据？</summary><p>仓库 <code>scripts/</code> 里有抓取与生成脚本：<code>fetch_data_db.py</code>（/data 列表页）、<code>fetch_explore_slices.py</code>（/explore 筛选切片）、<code>fetch_stories.py</code>（stories 详情页）、<code>analyze.py</code>（生成 data/）、<code>build_site.py</code>（生成本页）。</p></details>

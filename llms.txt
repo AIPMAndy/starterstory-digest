@@ -9,9 +9,54 @@
 - GitHub：https://github.com/AIPMAndy/starterstory-digest
 - 数据快照日期：2026-12-17
 - 样本量：2,346 条生意公开样本（全站页面自述 4,414 个生意）；Explore 案例卡片 573 条；Stories 详情页 177 条
-- 样本中位月收入：$40K/月；solo 评分中位 62；solo 评分 ≥80 共 151 条
-- Starter Story 官方口径：4,414 个生意；中位月收入 $20K（中间一半 $4K–$100K）；获客 SEO 47% / 口碑 43% / 邮件 34%；模式 订阅 53% / SaaS 24% / 电商 16%；58% 为创始人自报
+- 样本中位月收入为 40,000 美元，solo 评分中位数为 62，其中 151 条评分达到 80 分。
+- 原平台页头数字见汇总文件的 site_headline，本站的样本统计见 businesses。
 - 许可：代码 MIT；文档/数据/网站 CC BY 4.0（保留署名与来源链接）
+
+
+## [这份数据库能查到多少条生意？](https://aipmandy.github.io/starterstory-digest/#sample-scope)
+
+2026-12-17 的中文数据库快照包含 2,346 条公开样本。同日原平台页头列出 4,414 个生意。本站筛选和图表按 2,346 条计算，样本来自公开页面，无法代表整个平台。
+
+单人适配度达到 80 分的有 151 条。其中 96 条收入标为创始人自报（Reported），55 条标为平台估算（Estimated）。两种收入都未经独立核实。
+
+### 只读复核
+
+读取样本 JSON 数组，按数值字段 solo_score 大于等于 80 筛选，用 revenue_source 分组计数。用汇总中的 businesses.n、businesses.solo_score.ge80 交叉核对。快照或条数不符时报告差异。
+
+评分只用于初筛。字段缺失请标为未知，读取失败请报告文件和原因，只有数据完整且没有命中时才返回 0。
+
+先看字段说明，再用样本数据复算。引用时保留快照日期、筛选条件和来源。
+
+- [样本 JSON](https://aipmandy.github.io/starterstory-digest/data/businesses.json)
+- [汇总与来源](https://aipmandy.github.io/starterstory-digest/data/stats.json)
+- [字段说明](https://aipmandy.github.io/starterstory-digest/docs/02-data-map.md)
+- [统计说明](https://aipmandy.github.io/starterstory-digest/docs/03-what-the-data-says.md)
+
+以下 JSON 是离线核对样例，无需登录或提交。仅读取上面的公开原文。
+
+~~~json
+{
+  "page": "https://aipmandy.github.io/starterstory-digest/#sample-scope",
+  "read_only": true,
+  "input": {
+    "snapshot": "2026-12-17",
+    "solo_score_min": 80
+  },
+  "expected": {
+    "rows": 2346,
+    "matched": 151,
+    "Reported": 96,
+    "Estimated": 55
+  },
+  "sources": [
+    "https://aipmandy.github.io/starterstory-digest/data/businesses.json",
+    "https://aipmandy.github.io/starterstory-digest/data/stats.json",
+    "https://aipmandy.github.io/starterstory-digest/docs/02-data-map.md",
+    "https://aipmandy.github.io/starterstory-digest/docs/03-what-the-data-says.md"
+  ]
+}
+~~~
 
 ## 数据文件
 

@@ -1,4 +1,4 @@
-# Starter Story Digest — an open Chinese database of 4,000+ real businesses
+# Starter Story Digest — an open Chinese database of 2,346 public business records
 
 > A structured, open-source digest of [Starter Story](https://www.starterstory.com/explore) public data:
 > monthly revenue, business model, growth channels, starting cost and a "solo score" for thousands of real
@@ -11,7 +11,7 @@
 
 ## What is this
 
-- `data/businesses.csv|json` — structured public data of 4,414 businesses listed on Starter Story's Idea Database (a public sample crawled on 2026-12-17: name, website, description, monthly revenue, revenue source, business model, growth channels, customers, solo score, founding year, team, starting cost).
+- `data/businesses.csv|json` — 2,346 records from the 4,414 listings shown by Starter Story on the snapshot date (a public sample crawled on 2026-12-17: name, website, description, monthly revenue, revenue source, business model, growth channels, customers, solo score, founding year, team, starting cost).
 - `data/explore-cases.csv` — cards from `/explore` (case-study database) with reads, revenue, starting cost, tags.
 - `data/stories-detail.csv` — public story pages metadata (founder, company, location, year started, revenue, headcount).
 - `docs/01…08` — Chinese methodology: what Starter Story is, data map, what the data says, business models, growth channels, idea selection, 30-day validation, case teardowns.

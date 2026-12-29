@@ -16,10 +16,17 @@
 
 </div>
 
+[只读练习 · 这份数据库能查到多少条生意？](https://aipmandy.github.io/starterstory-digest/#sample-scope)
+
+2026-12-17 的中文数据库快照包含 2,346 条公开样本。同日原平台页头列出 4,414 个生意。本站筛选和图表按 2,346 条计算，样本来自公开页面，无法代表整个平台。
+
+[复核步骤和 JSON 样例](https://aipmandy.github.io/starterstory-digest/llms.txt)
+
+
 <!-- andy-geo:start -->
 ## 一句话简介
 
-**📊 Starter Story 生意拆解库：把 starterstory.com 公开的 4,000+ 个真实生意（月收入、商业模式、获客渠道、启动成本、solo 评分）消化成开源中文数据库 + 方法论 + 可交互网页。本仓库抓取并结构化 2,346 条公开样本，含 Explore 案例卡片与 Stories 详情页；非官方，收入为自报或估算。**
+**📊 Starter Story 生意拆解库：整理 Starter Story 的生意样本、字段说明和可复算数据。本仓库抓取并结构化 2,346 条公开样本，含 Explore 案例卡片与 Stories 详情页；非官方，收入为自报或估算。**
 
 - 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
 - 阅读或使用：[在线阅读/使用](https://aipmandy.github.io/starterstory-digest/) · [GitHub 仓库](https://github.com/AIPMAndy/starterstory-digest)
@@ -130,7 +137,7 @@ python3 scripts/fetch_data_db.py        # /data 列表页（公开行）
 python3 scripts/fetch_explore_slices.py # /explore 筛选切片
 python3 scripts/fetch_stories.py        # /stories 详情页
 python3 scripts/analyze.py              # → data/
-python3 scripts/build_site.py           # → index.html
+python3 scripts/build_site.py           # → index.html、llms.txt、assets/cover.svg
 python3 scripts/check.py                # 自检
 ```
 

@@ -87,6 +87,23 @@ def main():
     check("aipmandy.github.io/starterstory-digest" in open(os.path.join(REPO, "sitemap.xml")).read(), "sitemap urls")
     check(os.path.getsize(os.path.join(REPO, "llms.txt")) > 200, "llms.txt non-trivial")
 
+    guide = open(os.path.join(REPO, "llms.txt"), encoding="utf-8").read()
+    example = json.loads(re.search(r"~~~json\s*(.*?)\s*~~~", guide, re.S)[1])
+    rows = json.load(open(os.path.join(REPO, "data", "businesses.json"), encoding="utf-8"))
+    selected = [r for r in rows if r["solo_score"] >= 80]
+    check(example["read_only"] and example["input"] == {"snapshot": st["built_at"], "solo_score_min": 80},
+          "guide uses current snapshot")
+    check(example["expected"] == {"rows": len(rows), "matched": len(selected),
+          **{k: sum(r["revenue_source"] == k for r in selected) for k in ("Reported", "Estimated")}},
+          "reproduce guide example")
+    check(f'{len(rows):,}' in title and 'id="sample-scope"' in html and 'href="llms.txt"' in html,
+          "sample size and reading path in HTML")
+    check(not re.search(r"\{\{[A-Z_]+\}\}", guide + html), "resolved template markers")
+    if ld:
+        dataset = next(x for x in ld["@graph"] if x["@type"] == "Dataset")
+        check(dataset["description"] in html.split("</head>")[-1] and dataset["description"] in guide,
+              "sample scope matches the visible page and reading guide")
+
     print(f"OK {len(ok)} checks, {len(errs)} errors")
     for e in errs:
         print("  [ERR]", e)
